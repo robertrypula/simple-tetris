@@ -1,6 +1,17 @@
 # Simple Tetris
 
-# Update from 2023.02.08 - standalone WORKING even simpler tetris
+
+# Update 2026.12.23 - project moved to 'Bare Blocks' repo
+
+The standalone version evolved further and was moved to a dedicated repository as **Bare Blocks** - stripped down even more to run on tiny word sizes (down to 5-bit), microcontrollers, or a homemade CPU, in both 256-word and 512-word versions.
+
+[New repository](https://github.com/robertrypula/bare-blocks)
+
+[Play online](https://cdn.rypula.pl/bare-blocks/)
+
+![Bare Blocks gameplay](https://cdn.rypula.pl/bare-blocks/gameplay.gif)
+
+# Update 2023.02.08 - standalone WORKING even simpler tetris
 
 Initial project (Redux-like & TypeScript) started in 2018 and it was never finished as I lost interest in it. In the meantime I wanted to create yet another Tetris version that is totally platform independent & programming language independent. Somewhere in 2022 this finally happen but I never published it... until now! Below you will find link to fully working game:
 
@@ -29,7 +40,7 @@ Below you will find old docs for the Redux-like & TypeScript version that was ne
 [![dependencies Status](https://david-dm.org/robertrypula/simple-tetris/status.svg)](https://david-dm.org/robertrypula/simple-tetris)
 [![devDependencies Status](https://david-dm.org/robertrypula/simple-tetris/dev-status.svg)](https://david-dm.org/robertrypula/simple-tetris?type=dev)
 
-This package provides API that allows you to easily create clones of the 
+This package provides API that allows you to easily create clones of the
 Tetris game. It handles game core - your role is to write the UI. Library
 was inspired by Redux and was written from scratch in TypeScript.
 
@@ -143,17 +154,17 @@ const SimpleTetris = require('simple-tetris');
 const asciiRunner = new SimpleTetris.AsciiRunner();
 ```
 
-ASCII runner uses my other library ([terminal-game-io](https://github.com/robertrypula/terminal-game-io)) 
+ASCII runner uses my other library ([terminal-game-io](https://github.com/robertrypula/terminal-game-io))
 that simplifies basic input and output of the text based games.
 
 ## Changelog
 
-### Still TODO 
+### Still TODO
 - when tetrimino will hit the 'ground' attach it to the matrix (probably in **1.4.x**)
 - add delay after hard drop before creating new tetrimino (probably in **1.4.x**)
 - detect and remove completely filled lines (probably in **1.5.x**)
 - detect game over, pause game button, new game button (probably in **1.6.x**)
-- ...   
+- ...
 - (?) remove `terminal-game-io` from typescript definitions of _src/lib/ascii-runner.ts_ file and move this lib back to devDeps (breaking change, probably in **2.0.0**)
 - updates in interfaces like TetriminoRotation, TetriminoType instead of index, etc (breaking change, probably in **2.0.0**)
 - add separate Enum for Keys and remove KEY_CODE_* constants (breaking change, probably in **2.0.0**)
@@ -165,7 +176,7 @@ that simplifies basic input and output of the text based games.
 - ...
 
 ### 1.3.0 - ?? ?? 2018
-- move tetrimino one line down after given interval but still without attaching it to other blocks after reaching the 'ground' 
+- move tetrimino one line down after given interval but still without attaching it to other blocks after reaching the 'ground'
 - implement hard drop and integrate it with collision detection
 
 ### 1.2.0 - 25 November 2018
